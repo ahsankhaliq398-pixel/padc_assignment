@@ -1,0 +1,5 @@
+numpy
+numba
+pyopencl
+pocl-binary-distribution
+# pycuda  (only on a machine with an NVIDIA GPU and the CUDA toolkit)
